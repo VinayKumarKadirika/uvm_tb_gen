@@ -111,7 +111,7 @@ endclass : {class_name}
             nm = agent["agent_class"]["class_name"]
             env_mem.insert(0, f"\n\t{nm}_h = {nm}::type_id::create(\"{nm}_h\", this);")
 
-        lines = insert_at(env_mem, 12)
+        lines = insert_at(env_mem, 10+(len(AGENTS)*2))
 
     # -------------------------------------------------------------
     # 6. MAJOR = 3 → TEST CLASS
